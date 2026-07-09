@@ -27,7 +27,6 @@ export const PerspectiveGrid: React.FC<PerspectiveGridProps> = ({
               linear-gradient(to bottom, ${gridColor} 1px, transparent 1px)
             `,
                     backgroundSize: `30px 20px`,
-                    clipPath: 'polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)',
                     maskImage: 'linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 80%)',
                     WebkitMaskImage: 'linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 80%)'
 

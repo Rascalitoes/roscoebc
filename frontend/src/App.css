@@ -13,6 +13,7 @@
 
 html:has(.gradient-bg){
   background-color: black;
+  overflow-x: hidden;
 }
 
 body {
