@@ -3,6 +3,10 @@
 ## --------------------------------------------------------
 /ideas
 dev-notes.*
+/images
+/scripts
+/database/Library
+.gitattributes
 
 ## --------------------------------------------------------
 ##                 Official React .gitignore
